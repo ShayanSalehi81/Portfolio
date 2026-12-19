@@ -16,10 +16,13 @@ window.SITE = {
       pageTitle: 'Shayan Salehi — Sharif University of Technology',
       description: 'Shayan Salehi, M.Sc. student in Artificial Intelligence at Sharif University of Technology. Research on language and vision–language models, tool use and AI for healthcare.',
       skip: 'Skip to content',
-      nav: { about: 'About', publications: 'Publications', experience: 'Experience', research: 'Research', education: 'Education', teaching: 'Teaching', projects: 'Projects', contact: 'Contact' },
+      nav: { profile: 'Profile', research: 'Research', industry: 'Industry', background: 'Background', contact: 'Contact' },
+      index: 'On this page', sections: 'Main sections', timeline: 'Research timeline',
+      allPapers: 'All publications', fullWork: 'Full experience',
+      scholarShort: 'Scholar', cvShort: 'CV', copyFailed: 'Select the email address to copy it.',
       langSwitch: 'فارسی', langLabel: 'نمایش به فارسی',
       themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
-      motionPause: 'Pause background animation', motionPlay: 'Play background animation',
+      motionPause: 'Pause animations', motionPlay: 'Play animations',
       menuOpen: 'Open menu', menuClose: 'Close menu',
       present: 'Present', now: 'Now',
       email: 'Email', scholar: 'Google Scholar', github: 'GitHub', linkedin: 'LinkedIn', cv: 'CV (PDF)',
@@ -44,10 +47,13 @@ window.SITE = {
       pageTitle: 'شایان صالحی — دانشگاه صنعتی شریف',
       description: 'شایان صالحی، دانشجوی کارشناسی ارشد هوش مصنوعی دانشگاه صنعتی شریف؛ پژوهش در مدل‌های زبانی و بینایی-زبان، به‌کارگیری ابزار و هوش مصنوعی در سلامت.',
       skip: 'رفتن به محتوا',
-      nav: { about: 'درباره', publications: 'انتشارات', experience: 'سوابق کاری', research: 'پژوهش', education: 'تحصیلات', teaching: 'تدریس', projects: 'پروژه‌ها', contact: 'تماس' },
+      nav: { profile: 'معرفی', research: 'پژوهش', industry: 'صنعت', background: 'سوابق علمی', contact: 'تماس' },
+      index: 'در این صفحه', sections: 'بخش‌های اصلی', timeline: 'خط زمانی پژوهش‌ها',
+      allPapers: 'همهٔ انتشارات', fullWork: 'همهٔ سوابق کاری',
+      scholarShort: 'گوگل اسکالر', cvShort: 'رزومه', copyFailed: 'برای کپی، نشانی ایمیل را انتخاب کنید.',
       langSwitch: 'English', langLabel: 'View in English',
       themeDark: 'تغییر به پوسته تیره', themeLight: 'تغییر به پوسته روشن',
-      motionPause: 'توقف پویانمایی پس‌زمینه', motionPlay: 'پخش پویانمایی پس‌زمینه',
+      motionPause: 'توقف پویانمایی‌ها', motionPlay: 'پخش پویانمایی‌ها',
       menuOpen: 'باز کردن منو', menuClose: 'بستن منو',
       present: 'اکنون', now: 'اکنون',
       email: 'ایمیل', scholar: 'گوگل اسکالر', github: 'گیت‌هاب', linkedin: 'لینکدین', cv: 'رزومه (PDF، انگلیسی)',
@@ -71,6 +77,10 @@ window.SITE = {
   },
 
   profile: {
+    intro: {
+      en: 'I study how language models learn from each other and use tools. At AVIA, I build and evaluate AI systems for voice and chat.',
+      fa: 'پژوهش من دربارهٔ نحوهٔ یادگیری مدل‌های زبانی از یکدیگر و استفادهٔ آن‌ها از ابزارهاست. در AVIA سامانه‌های هوش مصنوعی را برای مکالمهٔ صوتی و متنی توسعه می‌دهم و ارزیابی می‌کنم.'
+    },
     en: { name: 'Shayan Salehi', role: 'M.Sc. Student in Artificial Intelligence', affiliation: 'Sharif University of Technology, Tehran, Iran' },
     fa: { name: 'شایان صالحی', role: 'دانشجوی کارشناسی ارشد هوش مصنوعی', affiliation: 'دانشگاه صنعتی شریف، تهران' }
   },
@@ -104,6 +114,7 @@ window.SITE = {
     fa: { title: 'انتشارات' },
     items: [
       {
+        id: 'neurips-mdkd',
         title: 'Learning from Disagreement: Maximum Divergence Knowledge Distillation',
         authors: 'A. Jafari, P. Fashi, M. Rezagholizadeh, H. Golmankhaneh, S. Salehi, V. Appia, E. Barsoum, A. Ghodsi',
         short: 'NeurIPS 2026', status: 'published',
@@ -174,6 +185,11 @@ window.SITE = {
     fa: { title: 'سوابق کاری' },
     items: [
       {
+        id: 'avia',
+        summary: {
+          en: 'Built a voice assistant backend with LiveKit, developed a chat evaluation dashboard and improved LLM caching.',
+          fa: 'پیاده‌سازی زیرساخت دستیار صوتی با LiveKit، توسعهٔ داشبورد ارزیابی مکالمات و بهبود حافظهٔ نهان مدل‌های زبانی بزرگ.'
+        },
         start: '2025-06', end: null, org: { en: 'AVIA', fa: 'AVIA' }, role: { en: 'Senior Machine Learning Engineer', fa: 'مهندس ارشد یادگیری ماشین' },
         en: [
           'Served and benchmarked <b>System-1</b> models such as JEV on decision-making tasks.',
